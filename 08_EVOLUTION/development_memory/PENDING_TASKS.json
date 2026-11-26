@@ -1,0 +1,46 @@
+{
+  "blocking": [
+    "Build and package llama.cpp native library for arm64-v8a; run GGUF inference benchmark on Redmi Note 10 Pro",
+    "Integrate a real glTF renderer and licensed avatar assets (Living Core 3D)",
+    "Integrate real image/video providers; keep remote transfer disabled until explicit consent and disclose costs",
+    "Integrate official WireGuard tunnel backend, Android VpnService lifecycle, and valid user-provided server profile",
+    "Add lifecycle auto-lock and decide biometric-gated encryption-key policy; test device credential fallback",
+    "Run Gradle build in functional environment (Linux/macOS/GitHub Actions), assemble debug APK, install and test on Redmi Note 10 Pro MIUI 14"
+  ],
+  "completed_v0_6": [
+    "Universal Streaming SSE Client — OpenAI, Anthropic, Gemini auto-detect",
+    "CompletionManager — Router unificado con fallback a motor local",
+    "SemanticMemoryStore — RAG local TF-IDF 256-dim + similitud coseno",
+    "ConversationStore — Multi-chat con historial aislado (100 msg/chat)",
+    "EnhancedAuraEngine — Motor unificado: remoto + memoria + contexto + fallback",
+    "AdvancedParams — Temperature, MaxTokens, TopP, Streaming toggle persistidos",
+    "EnhancedChatScreen — Streaming visual, cursor parpadeante, botón Stop",
+    "AdvancedSettingsPanel — Sliders Material 3 interactivos",
+    "CharacterProfiles v2 — 3 personalidades con system prompts completos",
+    "Build scripts — build_aura.sh + GitHub Actions workflow",
+    "Version bump — 0.5.0-dev → 0.6.0-dev (versionCode 2)"
+  ],
+  "implemented_but_needs_device_verification": [
+    "AES-GCM encrypted memory storage using Android Keystore with legacy plaintext database migration",
+    "BiometricPrompt identity verification action in Settings",
+    "Explicit remote-provider consent defaulting to off",
+    "Safe memory migration and fail-closed encrypted-memory loading",
+    "GGUF import storage quota and free-space guard",
+    "Streaming SSE multi-provider (OpenAI/Anthropic/Gemini)",
+    "Advanced parameters (temperature, maxTokens, topP, streaming)",
+    "Conversation management (create/list/delete with memory isolation)",
+    "Semantic memory recall/remember with TF-IDF embeddings",
+    "Enhanced chat UI with real-time streaming visualization",
+    "Advanced settings panel with interactive sliders",
+    "3 distinct AI personalities (AURA/LUMEN/NOVA) with custom system prompts"
+  ],
+  "external_requirements": [
+    "Android SDK 36, Build Tools 36, JDK 17, Android NDK/CMake",
+    "llama.cpp source and compatible GGUF model with suitable license",
+    "licensed glTF avatar asset and renderer dependency",
+    "media provider account/credentials only if user chooses remote generation",
+    "WireGuard server and valid profile supplied by user",
+    "Functional Gradle environment (Linux x86_64/macOS/GitHub Actions) for APK build"
+  ],
+  "safety": "Do not download or execute unverified code; do not send user data to remote services without explicit consent; do not purchase services or modify Android system settings without authorization."
+}

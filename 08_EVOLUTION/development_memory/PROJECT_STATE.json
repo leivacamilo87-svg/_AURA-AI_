@@ -1,0 +1,62 @@
+{
+  "project": "AURA AI",
+  "version": "0.6.0-dev",
+  "status": "v0.6_features_complete_build_blocked_on_phone",
+  "last_input_archive": "AURA_AI_Complete_Combined_v2(2).zip",
+  "completed_in_this_pass": [
+    "character-scoped encrypted memory wrapper",
+    "GGUF user-file import, private storage and validation",
+    "conservative Redmi inference starting profile",
+    "3D avatar asset contract",
+    "WireGuard backend adapter contract",
+    "handoff and remaining-blocker documentation",
+    "replace plaintext SQLite memory with AES-GCM encrypted Android Keystore storage",
+    "one-time migration from legacy plaintext memory database followed by legacy database deletion",
+    "wire BiometricPrompt into the settings identity verification action",
+    "require explicit opt-in before any configured remote LLM receives chat content",
+    "add local GGUF runtime lifecycle facade with explicit native-library availability checks",
+    "add conservative local-runtime policy tests",
+    "fail-closed legacy memory migration to prevent silent data loss",
+    "fail-closed handling of unreadable encrypted memory",
+    "enforce 300-entry memory cap in live state",
+    "verify encrypted secret preference commit result",
+    "bound GGUF import to 3 GiB and preserve at least 512 MiB free storage",
+    "add GGUF validator unit tests for missing files, magic header and context range",
+    "UNIVERSAL STREAMING SSE CLIENT — OpenAI, Anthropic, Gemini auto-detect",
+    "COMPLETION MANAGER — Router unificado con fallback a motor local",
+    "SEMANTIC MEMORY STORE — RAG local TF-IDF 256-dim + similitud coseno",
+    "CONVERSATION STORE — Multi-chat con historial aislado (100 msg/chat)",
+    "ENHANCED AURA ENGINE — Motor unificado: remoto + memoria + contexto + fallback",
+    "ADVANCED PARAMS — Temperature, MaxTokens, TopP, Streaming toggle persistidos",
+    "ENHANCED CHAT SCREEN — Streaming visual, cursor parpadeante, botón Stop",
+    "ADVANCED SETTINGS PANEL — Sliders Material 3 interactivos",
+    "CHARACTER PROFILES v2 — 3 personalidades con system prompts completos",
+    "BUILD SCRIPTS — build_aura.sh + GitHub Actions workflow",
+    "VERSION BUMP — 0.5.0-dev → 0.6.0-dev (versionCode 2)"
+  ],
+  "not_verified": [
+    "Gradle build on phone (blocked: libnative-platform.so missing for aarch64)",
+    "unit tests (blocked by Gradle)",
+    "APK installation on device",
+    "Redmi Note 10 Pro physical tests",
+    "llama.cpp JNI runtime availability on arm64-v8a",
+    "streaming integration tests with real APIs",
+    "memory semantic recall accuracy benchmarks"
+  ],
+  "must_not_claim_complete": [
+    "llama.cpp native inference (JNI bridge needs compiled llama.cpp library)",
+    "3D renderer / Living Core humano",
+    "image/video generation providers",
+    "WireGuard tunnel + server",
+    "automatic lock on app background + recovery tests",
+    "APK build and Redmi certification (requires external Gradle environment)",
+    "Markdown rendering + code highlighting in chat",
+    "function calling / agent framework"
+  ],
+  "ready_for": [
+    "external Gradle build (Linux/macOS/GitHub Actions)",
+    "unit test execution",
+    "device installation and manual QA",
+    "API integration testing (OpenAI/Anthropic/Gemini)"
+  ]
+}

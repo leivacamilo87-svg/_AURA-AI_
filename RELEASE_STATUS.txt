@@ -1,0 +1,19 @@
+AURA AI 0.5.0-dev — ENTREGA DE DESARROLLO
+
+Incluye el proyecto Android, módulos base y avanzados, mejoras de protección de memoria,
+controles de persistencia, importación GGUF con límites de almacenamiento y pruebas unitarias adicionales.
+
+VERIFICADO EN ESTE ENTORNO:
+- Compilación aislada de GgufModel.kt con Kotlin/JVM.
+- Sintaxis de scripts shell revisada con bash -n.
+- Preflight estructural disponible (no es compilación Android).
+- Integridad del ZIP se comprobará tras empaquetar.
+
+NO VERIFICADO / PENDIENTE:
+- No hay Gradle instalado ni Android SDK configurado en este entorno.
+- No se ejecutaron pruebas unitarias Android ni compilación APK.
+- llama.cpp/libaura_llama.so no está incluida.
+- Renderer humano 3D, generación de imagen/vídeo y túnel WireGuard no están operativos.
+- Sin prueba física en Redmi Note 10 Pro.
+
+No considerar esta entrega una aplicación final lista para instalar.
